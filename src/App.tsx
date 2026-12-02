@@ -233,8 +233,18 @@ function Film() {
 }
 
 function Scrap() {
-  const ids = ['candid-flower', 'candid-red', 'candid-sweater', 'candid-tilt-smile', 'candid-golden']
-  return <div className="scrap">{ids.map((id) => { const im = IMAGES.find((i) => i.id === id)!; return <figure key={id} className="fr rvi pol"><div className="fi" style={{ aspectRatio: `${im.w}/${im.h}` }}><Pic id={id} sizes="(max-width:480px) 50vw, 240px" /></div></figure> })}</div>
+  const images = byRole('gallery').slice(-5)
+  return (
+    <div className="scrap">
+      {images.map((im) => (
+        <figure key={im.id} className="fr rvi pol">
+          <div className="fi" style={{ aspectRatio: `${im.w}/${im.h}` }}>
+            <Pic id={im.id} sizes="(max-width:480px) 50vw, 240px" />
+          </div>
+        </figure>
+      ))}
+    </div>
+  )
 }
 
 function Invitation() {
