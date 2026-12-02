@@ -10,7 +10,7 @@ export const EVENT = {
   coords: null as null | { lat: number; lng: number },
   /** Optional hint for guests since the place isn't labeled on Google Maps, e.g. 'Beside the blue gate, across the chapel'. */
   landmark: '',
-  musicSrc: '/music/theme.mp3', // replace with your own licensed / royalty-free file
+  musicSrc: `${import.meta.env.BASE_URL}music/theme.mp3`, // replace with your own licensed / royalty-free file
 }
 export const mapsSearch = () => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(EVENT.address)}`
 export const mapsDirections = (origin?: { lat: number; lng: number }) =>

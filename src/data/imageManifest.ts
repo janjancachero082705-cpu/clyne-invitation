@@ -1,7 +1,7 @@
 export type Role = 'hero' | 'cover' | 'moment' | 'gallery' | 'candid'
 export interface Img { id: string; role: Role; w: number; h: number; alt: string }
 export const WIDTHS = [480, 900, 1400] as const
-export const src = (id: string, w: number = 900) => `/images/${id}-${w}.webp`
+export const src = (id: string, w: number = 900) => `${import.meta.env.BASE_URL}images/${id}-${w}.webp`
 export const srcSet = (id: string) => WIDTHS.map((w) => `${src(id, w)} ${w}w`).join(', ')
 /** To add photos: drop <id>-480/900/1400.webp into public/images and add a line here. */
 export const IMAGES: Img[] = [

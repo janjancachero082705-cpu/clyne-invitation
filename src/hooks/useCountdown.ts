@@ -10,7 +10,7 @@ const SEL = '.sec>.eye,.sec>.h2,.msg p,.card,.pg,.sw>div,.tabs,.panel,.names li,
 /** Fades/slides elements in when they enter the viewport and out again when they leave (both directions). */
 export function useReveal() {
   useEffect(() => {
-    const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('in', e.isIntersecting)), { threshold: 0.1, rootMargin: '0px 0px -6% 0px' })
+    if (typeof IntersectionObserver === 'undefined') return; const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('in', e.isIntersecting)), { threshold: 0.1, rootMargin: '0px 0px -6% 0px' })
     const seen = new WeakSet<Element>()
     const scan = () => document.querySelectorAll<HTMLElement>(SEL).forEach((el) => {
       if (seen.has(el)) return
