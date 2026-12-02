@@ -159,3 +159,121 @@ footer{position:relative;overflow:hidden}footer>*:not(.fbgw){position:relative;z
 .dcp .sw i{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}.dcp .sw div{cursor:pointer}.dcp .sw div:hover i,.dcp .sw div:active i{transform:scale(1.22) rotate(10deg)}
 .card,.fr{transition:transform .3s}.card:active{transform:scale(.98)}
 @media (prefers-reduced-motion:reduce){.fp,.bst{display:none}}
+
+/* CANDLES DESIGN — elegant ivory, champagne and warm candlelight */
+.t-candles {
+  position: relative;
+  overflow: hidden;
+  color: #684a35;
+  border: 1px solid #dfc18b;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.95), transparent 55%),
+    linear-gradient(155deg, #fffdf5 0%, #f8edda 48%, #f1dfbd 100%);
+  box-shadow: 0 20px 45px -25px rgba(133, 91, 42, .45);
+}
+.t-candles::before,
+.t-candles::after {
+  content: "?";
+  position: absolute;
+  color: rgba(183, 137, 69, .22);
+  font-size: 92px;
+  line-height: 1;
+  pointer-events: none;
+}
+.t-candles::before { top: 12px; left: 8px; }
+.t-candles::after { right: 8px; bottom: 12px; }
+.t-candles h3 {
+  position: relative;
+  color: #79552d;
+  font-size: 42px;
+  letter-spacing: .015em;
+}
+.t-candles .bl {
+  position: relative;
+  color: #98764d;
+}
+.t-candles .names {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.t-candles .names li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 58px;
+  padding: 9px 8px;
+  border: 1px solid rgba(194, 157, 99, .42);
+  border-radius: 13px;
+  background: rgba(255,255,255,.72);
+  box-shadow: 0 5px 14px rgba(117, 83, 43, .06);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .025em;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.t-candles .names li i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 27px;
+  width: 27px;
+  height: 27px;
+  border: 1px solid #d7b574;
+  border-radius: 50%;
+  color: #8b642f;
+  background: linear-gradient(145deg, #fffdf5, #f2dfb9);
+  font: 600 12px 'Cormorant Garamond', serif;
+}
+.t-candles .names li:nth-child(3n) {
+  background: rgba(255, 250, 235, .9);
+}
+
+/* Refined tradition navigation */
+.tabs {
+  gap: 9px;
+}
+.tab {
+  padding: 8px 7px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .025em;
+  box-shadow: 0 5px 14px rgba(62, 10, 20, .045);
+}
+.tab:hover {
+  background: #fff4e8;
+  transform: translateY(-1px);
+}
+.tab:focus-visible,
+.sub button:focus-visible {
+  outline: 3px solid rgba(201, 160, 99, .55);
+  outline-offset: 3px;
+}
+.tabs .tab:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: 50%;
+  justify-self: center;
+}
+.panel {
+  box-shadow: 0 16px 36px -25px rgba(62, 10, 20, .35);
+}
+@media (max-width: 360px) {
+  .t-candles .names {
+    grid-template-columns: 1fr;
+  }
+  .t-candles .names li {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .t-candles .names li {
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .t-candles .names li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(117, 83, 43, .12);
+  }
+}
