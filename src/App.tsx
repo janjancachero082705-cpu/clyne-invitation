@@ -233,13 +233,13 @@ function Film() {
 }
 
 function Scrap() {
-  const images = byRole('gallery').slice(-5)
+  const images = byRole('gallery').filter((im) => im.id === 'gallery-jfif-01')
   return (
     <div className="scrap">
       {images.map((im) => (
         <figure key={im.id} className="fr rvi pol">
           <div className="fi" style={{ aspectRatio: `${im.w}/${im.h}` }}>
-            <Pic id={im.id} sizes="(max-width:480px) 50vw, 240px" />
+            <Pic id={im.id} sizes="(max-width:480px) 90vw, 400px" />
           </div>
         </figure>
       ))}
