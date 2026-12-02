@@ -1,4 +1,4 @@
-# Clyne Jane Puasan · 18th Birthday Debut (mobile-first invitation)
+# Clynjane Faith Puasan · 18th Birthday Debut (mobile-first invitation)
 React + Vite + TypeScript + Tailwind + Leaflet + Lucide. RSVP via Netlify Forms.
 
 ## Run

@@ -130,7 +130,7 @@ function Rsvp() {
         <label><input type="radio" name="attendance" value="Yes, I'll be there" checked={yes} onChange={() => setYes(true)} />Yes, I’ll be there</label>
         <label><input type="radio" name="attendance" value="Sorry, I can't attend" checked={!yes} onChange={() => setYes(false)} />Sorry, I can’t attend</label>
       </div>
-      <label>Message for Clyne Jane (optional)<textarea name="message" rows={3} /></label>
+      <label>Message for Clynjane (optional)<textarea name="message" rows={3} /></label>
       <button className="btn" disabled={st === 'sending'}>{st === 'sending' ? 'Sending…' : 'Send RSVP'}</button>
       <div className="status" role="status" aria-live="polite">{st === 'err' && 'Your RSVP was not saved. This works once the site is deployed on Netlify with Forms enabled. Please try again later.'}</div>
     </form>
@@ -142,7 +142,7 @@ function Actions() {
   const url = location.href.split('#')[0], u = encodeURIComponent(url)
   const cal = () => {
     const s = new Date(EVENT.isoStart), e = new Date(+s + 4 * 36e5), z = (d: Date) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')
-    const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Clyne Debut//EN', 'BEGIN:VEVENT', 'UID:clyne-debut-2027@invitation', `DTSTAMP:${z(new Date())}`, `DTSTART:${z(s)}`, `DTEND:${z(e)}`, 'SUMMARY:Clyne Jane Puasan 18th Birthday Debut', `LOCATION:${EVENT.address}`, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n')
+    const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Clyne Debut//EN', 'BEGIN:VEVENT', 'UID:clyne-debut-2027@invitation', `DTSTAMP:${z(new Date())}`, `DTSTART:${z(s)}`, `DTEND:${z(e)}`, 'SUMMARY:Clynjane Faith Puasan 18th Birthday Debut', `LOCATION:${EVENT.address}`, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n')
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([body], { type: 'text/calendar' })); a.download = 'clyne-debut.ics'; a.click()
   }
   const copy = async () => {
@@ -251,7 +251,7 @@ function Invitation() {
       <Cover onOpen={open} gone={opened} />
       <button className="fab r" onClick={() => setMenu(true)} aria-label="Open menu"><Menu size={22} /></button>
       <nav className={`menu ${menu ? 'open' : ''}`} aria-label="Sections">
-        <img className="mbg" src={src('tiara-hero', 900)} alt="" />
+        <img className="mbg" src={src('debut-hero', 900)} alt="" />
         <button className="fab r" onClick={() => setMenu(false)} aria-label="Close menu"><X size={24} /></button>
         <div className="ml">{NAV.map(([id, l]) => <a key={id} href={`#${id}`} onClick={() => setMenu(false)}>{l}</a>)}</div>
         <button className="mus" onClick={music.toggle} aria-pressed={music.on}>{music.on ? <Volume2 size={18} /> : <VolumeX size={18} />}<span>Violin music: {music.on ? 'On' : 'Off'}</span>{music.on && <span className="eq"><i /><i /><i /></span>}</button>
@@ -268,7 +268,7 @@ function Invitation() {
         </header>
         <Countdown />
         <section className="sec"><p className="eye">With grateful hearts</p>
-          <div className="msg"><p>With grateful hearts and endless excitement, we invite you to celebrate a beautiful milestone.</p><p>Eighteen years of memories, laughter, dreams, and endless possibilities.</p><p>As Clyne Jane begins a new chapter, your presence will make this celebration even more meaningful.</p></div>
+          <div className="msg"><p>With grateful hearts and endless excitement, we invite you to celebrate a beautiful milestone.</p><p>Eighteen years of memories, laughter, dreams, and endless possibilities.</p><p>As Clynjane begins a new chapter, your presence will make this celebration even more meaningful.</p></div>
         </section>
         <section className="ed a"><p className="vt">Eighteen beautiful years</p><figure className="fr rvi"><div className="fi" style={{ aspectRatio: `${m1.w}/${m1.h}` }}><Pic id={m1.id} /></div></figure><p className="cp rv">A celebration of love &amp; dreams</p></section>
         <section id="celebration" className="sec"><p className="eye">Save the date</p><h2 className="h2">The Celebration</h2>
@@ -285,9 +285,9 @@ function Invitation() {
         <Film />
         <section id="gallery" className="sec"><p className="eye">Moments</p><h2 className="h2">Gallery</h2><Gallery /></section>
         <section className="ed b"><p className="vt">New beginnings</p><figure className="fr rvi"><div className="fi" style={{ aspectRatio: `${m2.w}/${m2.h}` }}><Pic id={m2.id} /></div></figure><p className="cp rv">Join us as a new chapter begins</p></section>
-        <section className="sec"><p className="eye">Just Clyne</p><h2 className="h2">Beyond the Tiara</h2><Scrap /></section>
+        <section className="sec"><p className="eye">Just Clynjane</p><h2 className="h2">Beyond the Tiara</h2><Scrap /></section>
         <section id="rsvp" className="sec"><p className="eye">Kindly reply</p><h2 className="h2">RSVP</h2><figure className="rbn"><Pic id="rock-lean-wide" sizes="480px" /></figure><Rsvp /></section>
-        <footer><div className="fbgw"><Pic id="tiara-hero" sizes="480px" /></div><p className="sm">With love and gratitude</p><h3>{EVENT.celebrant}</h3><p style={{ opacity: .8 }}>18th Birthday Debut · {EVENT.dateLabel}</p></footer>
+        <footer><div className="fbgw"><Pic id="debut-hero" sizes="480px" /></div><p className="sm">With love and gratitude</p><h3>{EVENT.celebrant}</h3><p style={{ opacity: .8 }}>18th Birthday Debut · {EVENT.dateLabel}</p></footer>
       </main>
     </>
   )

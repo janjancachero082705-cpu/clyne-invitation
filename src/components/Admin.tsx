@@ -22,7 +22,7 @@ export default function Admin() {
   const nYes = (items ?? []).filter((i) => yes(i.attendance)).length
   return (
     <div className="adm">
-      <h1>Clyne’s RSVP Inbox</h1>
+      <h1>Clynjane’s RSVP Inbox</h1>
       {!items ? (
         <form onSubmit={(e) => { e.preventDefault(); load(input) }}>
           <label>Passcode<input type="password" value={input} onChange={(e) => setInput(e.target.value)} autoFocus /></label>

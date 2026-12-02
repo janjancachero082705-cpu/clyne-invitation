@@ -1,5 +1,5 @@
 export const EVENT = {
-  celebrant: 'Clyne Jane Puasan',
+  celebrant: 'Clynjane Faith Puasan',
   title: '18th Birthday Debut',
   isoStart: '2027-01-01T17:00:00+08:00', // 5:00 PM Asia/Manila (UTC+8, no DST)
   dateLabel: 'January 01, 2027',
