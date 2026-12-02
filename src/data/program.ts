@@ -1,0 +1,21 @@
+/** Debut program, in order. `d` is optional (shown under the title). */
+export const PROGRAM: { t: string; d?: string }[] = [
+  { t: 'Opening Prayer', d: 'Pastor Lodito Dablio' },
+  { t: 'Welcome Remarks' },
+  { t: 'Grand Entrance of Parents and the Debutante' },
+  { t: 'Grand Entrance of the 18 Candle and Roses' },
+  { t: '18 Roses Dance' },
+  { t: 'Father-Daughter Dance' },
+  { t: '18 Candles' },
+  { t: 'Dinner' },
+  { t: '18 Treasures' },
+  { t: '18 Blue Bills' },
+  { t: '18 Shots' },
+  { t: 'Special Messages' },
+  { t: 'Birthday Cake Ceremony' },
+  { t: 'Birthday Song and Wish' },
+  { t: 'Debutante’s Thank You Message' },
+  { t: 'Closing Remarks' },
+  { t: 'Socialization, Photo Opportunity and Dancing' },
+  { t: 'End of Program' },
+]
